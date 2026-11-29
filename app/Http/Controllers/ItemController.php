@@ -129,6 +129,10 @@ class ItemController extends Controller
 
     public function destroy(Item $item): RedirectResponse
     {
+        if ($item->loans()->exists()) {
+            return redirect()->route('items.index')->with('error', 'Barang tidak dapat dihapus karena memiliki riwayat peminjaman!');
+        }
+
         $item->delete();
 
         return redirect()->route('items.index')->with('status', 'Barang berhasil dihapus');
