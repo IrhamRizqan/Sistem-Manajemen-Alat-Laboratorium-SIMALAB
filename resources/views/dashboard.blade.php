@@ -40,9 +40,17 @@
 
                         <dt class="col-sm-5 text-secondary fw-normal">Total Unit Stok</dt>
                         <dd class="col-sm-7 mb-0 fw-semibold">{{ $totalStok }} unit</dd>
+
+                        <dt class="col-sm-5 text-secondary fw-normal">Total Peminjam</dt>
+                        <dd class="col-sm-7 mb-0 fw-semibold">{{ $totalPeminjam }} orang</dd>
+
+                        <dt class="col-sm-5 text-secondary fw-normal">Peminjaman Aktif</dt>
+                        <dd class="col-sm-7 mb-0 fw-semibold">{{ $peminjamanAktif }} transaksi</dd>
                     </dl>
                     <div class="d-flex flex-wrap gap-2">
                         <a href="{{ route('items.index') }}" class="btn btn-simalab btn-sm">Kelola Barang</a>
+                        <a href="{{ route('loans.index') }}" class="btn btn-simalab btn-sm">Kelola Peminjaman</a>
+                        <a href="{{ route('borrowers.index') }}" class="btn btn-outline-secondary btn-sm">Kelola Peminjam</a>
                         <a href="{{ route('categories.index') }}" class="btn btn-outline-secondary btn-sm">Kelola
                             Kategori</a>
                     </div>

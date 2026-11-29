@@ -40,6 +40,18 @@
                             Barang
                         </a>
                     </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('borrowers.*') ? 'active' : '' }}"
+                            href="{{ route('borrowers.index') }}">
+                            Peminjam
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {{ request()->routeIs('loans.*') ? 'active' : '' }}"
+                            href="{{ route('loans.index') }}">
+                            Peminjaman
+                        </a>
+                    </li>
                 </ul>
 
                 <div class="d-flex align-items-center gap-3 mt-2 mt-md-0">
