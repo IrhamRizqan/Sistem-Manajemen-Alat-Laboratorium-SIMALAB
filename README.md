@@ -6,6 +6,12 @@ Aplikasi web berbasis Laravel untuk mengelola data inventaris alat laboratorium,
 - Irham Rizqan Zakiy - 10124055
 - Rashad Shaquille Taofik - 10124050
 
+## Teknologi Yang Digunakan
+- PHP 8.3 & Laravel 13
+- MySQL
+- Bootstrap 5
+- Blade Template Engine
+
 ## Fitur Utama
 - Autentikasi petugas (Login, Register, Logout)
 - Dashboard ringkasan inventaris dan barang yang perlu perhatian
